@@ -39,14 +39,14 @@ Sou um desenvolvedor **Full Stack**  interessado em transformar código e proble
 #### **Backend & Database**
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,postgres,mysql,sqlite" />
+    <img src="https://skillicons.dev/icons?i=php,laravel,cs,dotnet,nodejs,postgres,mysql,sqlite" />
   </a>
 </p>
 
 #### **Frontend**
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,react,html,css,tailwind" />
+    <img src="https://skillicons.dev/icons?i=js,ts,react,html,css,tailwind" />
   </a>
 </p>
 
