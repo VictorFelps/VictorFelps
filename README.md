@@ -28,8 +28,8 @@ Sou um desenvolvedor **Full Stack**  interessado em transformar código e proble
 ### 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=VictorFelps&show_icons=true&theme=tokyonight" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VictorFelps&layout=compact&langs_count=7&theme=tokyonight" />
+  <img height="180em" src="https://github-readme-stats-two-gray-28.vercel.app/api?username=VictorFelps&show_icons=true&theme=tokyonight" />
+  <img height="180em" src="https://github-readme-stats-two-gray-28.vercel.app/api/top-langs/?username=VictorFelps&layout=compact&langs_count=7&theme=tokyonight" />
 </div>
 
 ---
